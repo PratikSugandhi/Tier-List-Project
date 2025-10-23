@@ -30,15 +30,22 @@ This project allows users to **create tiers**, **add images**, and **organize th
 
 Use these example URLs to test your project:
 
-```
+## ScreenShot-1
 ![Screenshot-1](./image/img1.png)
+
+## ScreenShot-2
 ![Screenshot-2](./image/img2.png)
+
+## ScreenShot-3
 ![Screenshot-3](./image/img3.png)
+
+## ScreenShot-4
 ![Screenshot-4](./image/img4.png)
+
+## ScreenShot-5
 ![Screenshot-5](./image/img5.png)
 
 
-```
 
 ---
 
