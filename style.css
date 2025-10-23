@@ -1,0 +1,177 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #232345);
+  font-family: "Poppins", sans-serif;
+  padding: 0;
+  margin: 0;
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+/* Main Heading */
+#heading-name {
+  font-size: 45px;
+  color: #00ffff;
+  text-shadow: 0 0 15px #00ffff;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Labels and Inputs */
+label {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffcccb;
+}
+
+input {
+  font-size: large;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  width: 40%;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+input:hover,
+input:focus {
+  background-color: #ffffff;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+/* Buttons */
+#submit-btn,
+#submit-btn-url {
+  padding: 8px 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #ff7f7f;
+  border-radius: 12px;
+  font-size: 16px;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 0 10px #ff7f7f;
+}
+
+#submit-btn:hover,
+#submit-btn-url:hover {
+  background-color: #00b4d8;
+  box-shadow: 0 0 15px #00b4d8;
+}
+
+/* Divider line */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #00ffff, #ff7f7f);
+  margin: 1.5rem auto;
+  width: 80%;
+  border-radius: 2px;
+}
+
+/* Tier Section Styling */
+#tier-bucket {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Each Tier Box */
+.NewOuterDiv {
+  border: 3px solid #00ffff;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  width: 80%;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.NewTier-heading {
+  color: #ffcccb;
+  background-color: #737f56;
+  font-size: 28px;
+  margin-right: 1rem;
+  text-shadow: 0 0 8px #ff7f7f;
+}
+
+.NewTierDiv {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  flex-grow: 1;
+}
+
+/* Non-Tier Images Section */
+#non-tier-sec {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+/* Image Div Container */
+.non-tier-image-div {
+  width: 90px;
+  height: 90px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: grab;
+  transition: transform 0.2s ease, border 0.2s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.non-tier-image-div:hover {
+  transform: scale(1.08);
+  border-color: #00ffff;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+/* Images inside Divs */
+.non-tier-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  input {
+    width: 70%;
+  }
+
+  .NewOuterDiv {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .NewTier-heading {
+    margin: 0;
+  }
+
+  .non-tier-image-div {
+    width: 75px;
+    height: 75px;
+  }
+}

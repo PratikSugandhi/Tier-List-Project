@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tier List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="heading-name">Welcome to tier List Maker</h1>
+    <!-- form for taking tier name -->
+    <form id="form" action="get">
+        <label for="Tier Name" id="tier-name">Tier Name</label>
+        <input autocomplete="off" type="text" id="tier-input-placeholder" placeholder="Enter Tier Name">
+        <br>
+        <button type="submit" id="submit-btn">Click Me</button>
+    </form>
+    <hr>
+    
+    <!-- form for taking tier url of tier image -->
+
+    <form action="get">
+        <label for="Tier Url" id="tier-url-label">Enter the url of image</label>
+        <input autocomplete="off" type="text" id="tier-url-input" placeholder="Enter the URL of image...">
+        <br>
+        <button type="submit" id="submit-btn-url">Click Me</button>
+    </form>
+    <!-- section for tier name -->
+    <section id="tier-bucket">
+        <!-- <div id="bucket">
+            <h1>Catogary-1</h1>
+            <div id="Tier-list-items">
+
+            </div>
+        </div> -->
+    </section>
+    <hr>
+
+    <!-- section for tier image -->
+     <section id="non-tier-sec">
+        <!-- <div class="non-tier-image-div" draggable="true">
+            <img class="non-tier-img" src="https://th.bing.com/th/id/OIP.BVFfgRwWhwj-mB9ONRPHEwHaLQ?w=115&h=180&c=7&r=0&o=7&cb=12&dpr=1.4&pid=1.7&rm=3" alt="broken image">
+        </div> -->
+     </section>
+    
+    <script src="./script.js"></script>
+
+</body>
+</html>
