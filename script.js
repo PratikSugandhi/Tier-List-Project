@@ -1,3 +1,11 @@
+// the item to which we have to drag so it should make draggable and inside it you have to set dragstart eventlistner.
+// the element on which you are putting or droping so that element should be make as dropable.
+// so in our case we are making tier list as dropable and image as draggable.
+// Every item (card/image/text) → must be draggable
+// Every tier (row/box) → must be a drop zone
+// dragstart → when dragging begins
+// dragover → REQUIRED on drop zone (otherwise drop won’t work)
+// drop → where item is released.
 const submitBtn = document.getElementById("submit-btn");
 const placeholderEnteredData = document.getElementById("tier-input-placeholder");
 const sectionForNewTier = document.getElementById("tier-bucket");
